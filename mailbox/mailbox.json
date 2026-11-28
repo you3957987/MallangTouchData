@@ -16,7 +16,7 @@
       "type": "mail",
       "title": "업데이트 기념 보상",
       "summary": "말랑이와 함께해 주셔서 감사합니다!",
-      "content": "말랑이 만지기를 플레이해 주셔서 감사합니다.\n업데이트 기념으로 말랑 조각 20개를 보내드려요!",
+      "content": "멜랑토피아를 플레이해 주셔서 감사합니다.\n업데이트 기념으로 말랑 조각 20개를 보내드려요!",
       "date": "2026-10-15",
       "reward_type": "mallang_shards",
       "reward_amount": 20
@@ -55,7 +55,7 @@
       "id": "welcome_20261008",
       "type": "mail",
       "title": "환영 선물",
-      "summary": "말랑이 만지기에 오신 것을 환영해요!",
+      "summary": "멜랑토피아에 오신 것을 환영해요!",
       "content": "작은 환영 선물을 준비했어요.\n말랑 조각으로 상점을 둘러보세요.",
       "date": "2026-10-08",
       "reward_type": "mallang_shards",
