@@ -1,4 +1,103 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": "qa_mail_20261219_01",
+      "type": "mail",
+      "title": "우편 수령 테스트",
+      "summary": "멜랑 조각 1개",
+      "content": "우편 수령 확인용 멜랑 조각 1개를 보내드려요.",
+      "date": "2026-12-19",
+      "end_at": "2026-12-19T19:00:00+09:00",
+      "reward_type": "mallang_shards",
+      "reward_amount": 1,
+      "translations": {
+        "en": {
+          "title": "Mail delivery test",
+          "summary": "1 Mellang Shard",
+          "content": "We're sending you 1 Mellang Shard to check that you can claim mail rewards."
+        },
+        "ja": {
+          "title": "メール受け取りテスト",
+          "summary": "メランのかけら1個",
+          "content": "メールの受け取り確認用に、メランのかけらを1個お届けします。"
+        },
+        "zh_TW": {
+          "title": "郵件領取測試",
+          "summary": "梅朗碎片 1 個",
+          "content": "送上 1 個梅朗碎片，供您測試郵件領取功能。"
+        },
+        "zh_CN": {
+          "title": "邮件领取测试",
+          "summary": "梅朗碎片 1 个",
+          "content": "送上 1 个梅朗碎片，供你测试邮件领取功能。"
+        },
+        "es": {
+          "title": "Prueba de recepción de correo",
+          "summary": "1 fragmento de Mellang",
+          "content": "Te enviamos 1 fragmento de Mellang para comprobar que puedes recoger las recompensas del correo."
+        },
+        "pt_BR": {
+          "title": "Teste de recebimento de correio",
+          "summary": "1 fragmento de Mellang",
+          "content": "Enviamos 1 fragmento de Mellang para testar o resgate de recompensas pelo correio."
+        },
+        "fr": {
+          "title": "Test de réception du courrier",
+          "summary": "1 éclat de Mellang",
+          "content": "Nous vous envoyons 1 éclat de Mellang pour vérifier que vous pouvez récupérer vos récompenses par courrier."
+        },
+        "de": {
+          "title": "Test des Posteingangs",
+          "summary": "1 Mellang-Splitter",
+          "content": "Wir schicken dir 1 Mellang-Splitter, um zu prüfen, ob du Belohnungen per Post abholen kannst."
+        },
+        "it": {
+          "title": "Test di ricezione della posta",
+          "summary": "1 frammento di Mellang",
+          "content": "Ti inviamo 1 frammento di Mellang per verificare che tu possa ritirare le ricompense per posta."
+        },
+        "ru": {
+          "title": "Проверка получения почты",
+          "summary": "1 осколок мелланга",
+          "content": "Отправляем вам 1 осколок мелланга, чтобы проверить получение наград по почте."
+        },
+        "tr": {
+          "title": "Posta alma testi",
+          "summary": "1 Mellang parçası",
+          "content": "Posta ödüllerini alabildiğini kontrol etmek için sana 1 Mellang parçası gönderiyoruz."
+        },
+        "id": {
+          "title": "Tes penerimaan surat",
+          "summary": "1 Pecahan Mellang",
+          "content": "Kami mengirimkan 1 Pecahan Mellang untuk memastikan kamu bisa mengambil hadiah dari surat."
+        },
+        "th": {
+          "title": "ทดสอบการรับจดหมาย",
+          "summary": "เศษเมลลัง 1 ชิ้น",
+          "content": "เราส่งเศษเมลลังให้คุณ 1 ชิ้นเพื่อทดสอบการรับรางวัลทางจดหมาย"
+        },
+        "vi": {
+          "title": "Kiểm tra nhận thư",
+          "summary": "1 Mảnh Mellang",
+          "content": "Chúng tôi gửi bạn 1 Mảnh Mellang để kiểm tra tính năng nhận thưởng qua thư."
+        },
+        "pl": {
+          "title": "Test odbioru poczty",
+          "summary": "1 odłamek Mellanga",
+          "content": "Przesyłamy Ci 1 odłamek Mellanga, aby sprawdzić, czy możesz odbierać nagrody z poczty."
+        },
+        "nl": {
+          "title": "Test van de postontvangst",
+          "summary": "1 Mellang-scherfje",
+          "content": "We sturen je 1 Mellang-scherfje om te controleren of je beloningen via de post kunt ophalen."
+        },
+        "ms": {
+          "title": "Ujian penerimaan mel",
+          "summary": "1 Serpihan Mellang",
+          "content": "Kami menghantar 1 Serpihan Mellang kepada anda untuk menguji fungsi tuntutan ganjaran melalui mel."
+        }
+      }
+    }
+  ]
 }
