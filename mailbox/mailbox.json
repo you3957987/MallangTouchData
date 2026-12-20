@@ -697,6 +697,104 @@
           "content": "Ujian ini menyemak sama ada penanda bacaan pengumuman berubah dengan betul."
         }
       }
+    },
+    {
+      "id": "qa_mail_20261220_07",
+      "type": "mail",
+      "title": "테스트 우편 · 중복 수령",
+      "summary": "멜랑 조각 1개",
+      "content": "두 기기에서 같은 우편을 받는지 확인하는 테스트예요.",
+      "date": "2026-12-20",
+      "end_at": "2026-12-20T16:55:00+09:00",
+      "reward_type": "mallang_shards",
+      "reward_amount": 1,
+      "translations": {
+        "en": {
+          "title": "Test Mail · Duplicate Claims",
+          "summary": "1 Mellang Shard",
+          "content": "This test checks what happens when you claim the same mail on two devices."
+        },
+        "ja": {
+          "title": "テストメール・重複受け取り",
+          "summary": "メランのかけら 1個",
+          "content": "同じメールを2台の端末で受け取ったときの動作を確認するテストです。"
+        },
+        "zh_TW": {
+          "title": "測試郵件・重複領取",
+          "summary": "梅朗碎片 1 個",
+          "content": "這封郵件用來測試在兩台裝置上領取同一封郵件時的情況。"
+        },
+        "zh_CN": {
+          "title": "测试邮件·重复领取",
+          "summary": "梅朗碎片 1 个",
+          "content": "这封邮件用于测试在两台设备上领取同一封邮件时的情况。"
+        },
+        "es": {
+          "title": "Correo de prueba · Reclamación duplicada",
+          "summary": "1 fragmento de Mellang",
+          "content": "Esta prueba comprueba qué ocurre al reclamar el mismo correo en dos dispositivos."
+        },
+        "pt_BR": {
+          "title": "Correio de teste · Resgate duplicado",
+          "summary": "1 fragmento de Mellang",
+          "content": "Este teste verifica o que acontece ao resgatar a mesma mensagem em dois dispositivos."
+        },
+        "fr": {
+          "title": "Courrier de test · Double récupération",
+          "summary": "1 éclat de Mellang",
+          "content": "Ce test vérifie ce qui se passe lorsque vous récupérez la récompense du même courrier sur deux appareils."
+        },
+        "de": {
+          "title": "Testpost · Doppelte Abholung",
+          "summary": "1 Mellang-Splitter",
+          "content": "Dieser Test prüft, was passiert, wenn du die Belohnung derselben Nachricht auf zwei Geräten abholst."
+        },
+        "it": {
+          "title": "Posta di prova · Riscatto doppio",
+          "summary": "1 frammento di Mellang",
+          "content": "Questo test verifica cosa succede quando riscatti lo stesso messaggio su due dispositivi."
+        },
+        "ru": {
+          "title": "Тестовое письмо · Повторное получение",
+          "summary": "1 осколок мелланга",
+          "content": "Этот тест проверяет, что произойдёт при получении награды из одного письма на двух устройствах."
+        },
+        "tr": {
+          "title": "Test Postası · Tekrar Alma",
+          "summary": "1 Mellang parçası",
+          "content": "Bu test, aynı postanın ödülünü iki cihazda aldığında ne olduğunu kontrol eder."
+        },
+        "id": {
+          "title": "Pesan Uji · Klaim Ganda",
+          "summary": "1 Pecahan Mellang",
+          "content": "Tes ini memeriksa apa yang terjadi saat kamu mengklaim hadiah dari pesan yang sama di dua perangkat."
+        },
+        "th": {
+          "title": "จดหมายทดสอบ · รับซ้ำ",
+          "summary": "เศษเมลลัง 1 ชิ้น",
+          "content": "การทดสอบนี้ตรวจสอบว่าจะเกิดอะไรขึ้นเมื่อรับรางวัลจากจดหมายฉบับเดียวกันบนอุปกรณ์สองเครื่อง"
+        },
+        "vi": {
+          "title": "Thư thử nghiệm · Nhận trùng",
+          "summary": "1 mảnh Mellang",
+          "content": "Thử nghiệm này kiểm tra điều gì xảy ra khi bạn nhận thưởng từ cùng một thư trên hai thiết bị."
+        },
+        "pl": {
+          "title": "Wiadomość testowa · Podwójny odbiór",
+          "summary": "1 odłamek Mellanga",
+          "content": "Ten test sprawdza, co się dzieje po odebraniu nagrody z tej samej wiadomości na dwóch urządzeniach."
+        },
+        "nl": {
+          "title": "Testpost · Dubbel claimen",
+          "summary": "1 Mellang-scherfje",
+          "content": "Deze test controleert wat er gebeurt als je de beloning uit hetzelfde bericht op twee apparaten ophaalt."
+        },
+        "ms": {
+          "title": "Mel Ujian · Tuntutan Berganda",
+          "summary": "1 serpihan Mellang",
+          "content": "Ujian ini memeriksa perkara yang berlaku apabila anda menuntut ganjaran daripada mel yang sama pada dua peranti."
+        }
+      }
     }
   ]
 }
