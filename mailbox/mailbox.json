@@ -599,6 +599,104 @@
           "content": "Anda hanya boleh menuntut 1 serpihan Mellang dalam tempoh yang ditetapkan."
         }
       }
+    },
+    {
+      "id": "qa_mail_20261220_06",
+      "type": "notice",
+      "title": "테스트 06 공지 읽음 확인",
+      "summary": "공지 읽음 표시 검사",
+      "content": "공지 읽음 표시가 정상적으로 바뀌는지 확인하는 테스트예요.",
+      "date": "2026-12-20",
+      "end_at": "2026-12-20T13:00:00+09:00",
+      "reward_type": "",
+      "reward_amount": 0,
+      "translations": {
+        "en": {
+          "title": "Test 06 Notice read status",
+          "summary": "Check the read indicator",
+          "content": "This test checks that the notice’s read indicator updates correctly."
+        },
+        "ja": {
+          "title": "テスト06 お知らせの既読確認",
+          "summary": "既読表示のテスト",
+          "content": "お知らせの既読表示が正しく変わるかを確認するテストです。"
+        },
+        "zh_TW": {
+          "title": "測試 06 公告已讀確認",
+          "summary": "公告已讀標記測試",
+          "content": "這是用來確認公告的已讀標記是否正確變更的測試。"
+        },
+        "zh_CN": {
+          "title": "测试 06 公告已读确认",
+          "summary": "公告已读标记测试",
+          "content": "这是用来确认公告的已读标记是否正确变化的测试。"
+        },
+        "es": {
+          "title": "Prueba 06 Lectura de avisos",
+          "summary": "Comprobar el indicador de lectura",
+          "content": "Esta prueba comprueba que el indicador de lectura del aviso se actualiza correctamente."
+        },
+        "pt_BR": {
+          "title": "Teste 06 Leitura de avisos",
+          "summary": "Verificar o indicador de leitura",
+          "content": "Este teste verifica se o indicador de leitura do aviso muda corretamente."
+        },
+        "fr": {
+          "title": "Test 06 Lecture des annonces",
+          "summary": "Vérifier l’indicateur de lecture",
+          "content": "Ce test vérifie que l’indicateur de lecture de l’annonce se met à jour correctement."
+        },
+        "de": {
+          "title": "Test 06 Lesestatus der Mitteilung",
+          "summary": "Leseanzeige prüfen",
+          "content": "Dieser Test prüft, ob die Leseanzeige der Mitteilung korrekt aktualisiert wird."
+        },
+        "it": {
+          "title": "Test 06 Lettura degli avvisi",
+          "summary": "Controllo dell’indicatore di lettura",
+          "content": "Questo test verifica che l’indicatore di lettura dell’avviso si aggiorni correttamente."
+        },
+        "ru": {
+          "title": "Тест 06 Прочтение объявления",
+          "summary": "Проверка отметки о прочтении",
+          "content": "Этот тест проверяет, правильно ли меняется отметка о прочтении объявления."
+        },
+        "tr": {
+          "title": "Test 06 Duyurunun okunma durumu",
+          "summary": "Okundu göstergesini kontrol etme",
+          "content": "Bu test, duyurunun okundu göstergesinin doğru şekilde değiştiğini kontrol eder."
+        },
+        "id": {
+          "title": "Tes 06 Status baca pengumuman",
+          "summary": "Periksa indikator sudah dibaca",
+          "content": "Tes ini memeriksa apakah indikator baca pengumuman berubah dengan benar."
+        },
+        "th": {
+          "title": "ทดสอบ 06 สถานะอ่านประกาศ",
+          "summary": "ทดสอบตัวบอกสถานะอ่านแล้ว",
+          "content": "การทดสอบนี้ใช้ตรวจสอบว่าสถานะการอ่านประกาศเปลี่ยนอย่างถูกต้องหรือไม่"
+        },
+        "vi": {
+          "title": "Kiểm tra 06 Trạng thái đọc thông báo",
+          "summary": "Kiểm tra dấu đã đọc",
+          "content": "Bài kiểm tra này xác nhận dấu đã đọc của thông báo thay đổi đúng."
+        },
+        "pl": {
+          "title": "Test 06 Odczytanie ogłoszenia",
+          "summary": "Sprawdzenie znacznika przeczytania",
+          "content": "Ten test sprawdza, czy znacznik przeczytania ogłoszenia zmienia się poprawnie."
+        },
+        "nl": {
+          "title": "Test 06 Leesstatus van een aankondiging",
+          "summary": "De leesindicator controleren",
+          "content": "Deze test controleert of de leesindicator van de aankondiging correct verandert."
+        },
+        "ms": {
+          "title": "Ujian 06 Status bacaan pengumuman",
+          "summary": "Semak penanda sudah dibaca",
+          "content": "Ujian ini menyemak sama ada penanda bacaan pengumuman berubah dengan betul."
+        }
+      }
     }
   ]
 }
